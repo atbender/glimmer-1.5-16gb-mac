@@ -15,3 +15,6 @@ chat_template.jinja
 .race.lock
 .DS_Store
 /*.jsonl
+
+pi/node_modules/
+pi/.runtime/

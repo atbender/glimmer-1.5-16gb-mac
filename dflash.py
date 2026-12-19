@@ -3,7 +3,9 @@
 import json
 import struct
 
-from run import mx, nn, np
+import mlx.core as mx
+import mlx.nn as nn
+import numpy as np
 
 
 def load_draft(path):

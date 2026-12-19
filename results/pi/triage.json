@@ -1,0 +1,17 @@
+[
+  {
+    "service": "billing",
+    "outcome": "recovered",
+    "error": "NET-502"
+  },
+  {
+    "service": "search",
+    "outcome": "rolled_back",
+    "error": "HTTP-529"
+  },
+  {
+    "service": "sync",
+    "outcome": "healthy",
+    "error": null
+  }
+]

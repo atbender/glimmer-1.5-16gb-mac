@@ -1,0 +1,6 @@
+02:10:02 billing build passed commit=f501
+02:10:12 billing integration passed
+02:10:20 billing publish attempt=1 failed err=NET-502
+02:10:27 billing publish attempt=2 passed
+02:10:32 billing rollout passed region=eu
+02:10:47 billing smoke passed

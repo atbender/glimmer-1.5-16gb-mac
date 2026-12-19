@@ -1,0 +1,120 @@
+[
+  {
+    "task": "deployment",
+    "warm_wall_s": 54.53,
+    "requests": [
+      {
+        "input_tokens": 917,
+        "cached_tokens": 0,
+        "generated": 80,
+        "first_token_s": 35.641,
+        "decode_s": 6.2813,
+        "tok_s": 12.577,
+        "elapsed_s": 41.928,
+        "peak_MB": 13893,
+        "tools": [
+          "read"
+        ]
+      },
+      {
+        "input_tokens": 1074,
+        "cached_tokens": 896,
+        "generated": 55,
+        "first_token_s": 6.749,
+        "decode_s": 5.2468,
+        "tok_s": 10.292,
+        "elapsed_s": 11.996,
+        "peak_MB": 13893,
+        "tools": []
+      }
+    ]
+  },
+  {
+    "task": "triage",
+    "warm_wall_s": 106.79,
+    "requests": [
+      {
+        "input_tokens": 1109,
+        "cached_tokens": 0,
+        "generated": 243,
+        "first_token_s": 39.155,
+        "decode_s": 20.4099,
+        "tok_s": 11.857,
+        "elapsed_s": 59.571,
+        "peak_MB": 13912,
+        "tools": [
+          "read",
+          "read",
+          "read"
+        ]
+      },
+      {
+        "input_tokens": 1473,
+        "cached_tokens": 1088,
+        "generated": 274,
+        "first_token_s": 14.098,
+        "decode_s": 24.6133,
+        "tok_s": 11.092,
+        "elapsed_s": 38.717,
+        "peak_MB": 13931,
+        "tools": [
+          "write"
+        ]
+      },
+      {
+        "input_tokens": 1637,
+        "cached_tokens": 1472,
+        "generated": 17,
+        "first_token_s": 6.428,
+        "decode_s": 1.5671,
+        "tok_s": 10.21,
+        "elapsed_s": 7.995,
+        "peak_MB": 13949,
+        "tools": []
+      }
+    ]
+  },
+  {
+    "task": "coding",
+    "warm_wall_s": 121.06,
+    "requests": [
+      {
+        "input_tokens": 1050,
+        "cached_tokens": 0,
+        "generated": 74,
+        "first_token_s": 40.223,
+        "decode_s": 10.9207,
+        "tok_s": 6.685,
+        "elapsed_s": 51.147,
+        "peak_MB": 13949,
+        "tools": [
+          "read"
+        ]
+      },
+      {
+        "input_tokens": 1239,
+        "cached_tokens": 1024,
+        "generated": 371,
+        "first_token_s": 8.167,
+        "decode_s": 45.4984,
+        "tok_s": 8.132,
+        "elapsed_s": 53.673,
+        "peak_MB": 13949,
+        "tools": [
+          "write"
+        ]
+      },
+      {
+        "input_tokens": 1486,
+        "cached_tokens": 1216,
+        "generated": 49,
+        "first_token_s": 9.908,
+        "decode_s": 5.7126,
+        "tok_s": 8.402,
+        "elapsed_s": 15.621,
+        "peak_MB": 13949,
+        "tools": []
+      }
+    ]
+  }
+]

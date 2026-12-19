@@ -1,0 +1,90 @@
+[
+  {
+    "task": "triage",
+    "warm_wall_s": 118.7,
+    "requests": [
+      {
+        "input_tokens": 1107,
+        "cached_tokens": 0,
+        "generated": 169,
+        "first_token_s": 44.388,
+        "decode_s": 15.4686,
+        "tok_s": 10.861,
+        "elapsed_s": 59.869,
+        "peak_MB": 13912,
+        "tools": [
+          "read",
+          "read",
+          "read"
+        ]
+      },
+      {
+        "input_tokens": 1471,
+        "cached_tokens": 1088,
+        "generated": 274,
+        "first_token_s": 14.664,
+        "decode_s": 32.4769,
+        "tok_s": 8.406,
+        "elapsed_s": 47.149,
+        "peak_MB": 13931,
+        "tools": [
+          "write"
+        ]
+      },
+      {
+        "input_tokens": 1635,
+        "cached_tokens": 1440,
+        "generated": 17,
+        "first_token_s": 7.614,
+        "decode_s": 2.0853,
+        "tok_s": 7.673,
+        "elapsed_s": 9.7,
+        "peak_MB": 13950,
+        "tools": []
+      }
+    ]
+  },
+  {
+    "task": "coding",
+    "warm_wall_s": 78.0,
+    "requests": [
+      {
+        "input_tokens": 1048,
+        "cached_tokens": 992,
+        "generated": 74,
+        "first_token_s": 2.555,
+        "decode_s": 6.217,
+        "tok_s": 11.742,
+        "elapsed_s": 8.773,
+        "peak_MB": 13950,
+        "tools": [
+          "read"
+        ]
+      },
+      {
+        "input_tokens": 1237,
+        "cached_tokens": 1024,
+        "generated": 359,
+        "first_token_s": 7.939,
+        "decode_s": 44.1637,
+        "tok_s": 8.106,
+        "elapsed_s": 52.103,
+        "peak_MB": 13950,
+        "tools": [
+          "write"
+        ]
+      },
+      {
+        "input_tokens": 1484,
+        "cached_tokens": 1216,
+        "generated": 49,
+        "first_token_s": 9.911,
+        "decode_s": 6.7186,
+        "tok_s": 7.144,
+        "elapsed_s": 16.63,
+        "peak_MB": 13950,
+        "tools": []
+      }
+    ]
+  }
+]

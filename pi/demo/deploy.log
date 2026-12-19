@@ -1,0 +1,4 @@
+2026-12-19 00:12:00 job=payments step=migrate state=ok
+2026-12-19 00:12:04 job=payments step=compile state=ok
+2026-12-19 00:12:07 job=payments step=test state=failed code=PX-817 retry=2
+2026-12-19 00:12:12 job=payments step=release state=skipped

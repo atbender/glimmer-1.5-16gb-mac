@@ -1,0 +1,50 @@
+{
+  "G39": {
+    "correct": true,
+    "detail": "18 (expected 18)",
+    "extra": null,
+    "generated": 146
+  },
+  "H114": {
+    "correct": true,
+    "detail": "pass",
+    "extra": 500,
+    "generated": 164
+  },
+  "H119": {
+    "correct": true,
+    "detail": "pass",
+    "extra": 500,
+    "generated": 179
+  },
+  "G8": {
+    "correct": true,
+    "detail": "45 (expected 45)",
+    "extra": null,
+    "generated": 186
+  },
+  "J2": {
+    "correct": true,
+    "detail": "{\"nomes\": [\"Ana\", \"Dora\", \"Eva\"], \"media\": 80}",
+    "extra": null,
+    "generated": 197
+  },
+  "R2": {
+    "correct": true,
+    "detail": "1083 (expected 1083)",
+    "extra": null,
+    "generated": 215
+  },
+  "J1": {
+    "correct": true,
+    "detail": "{\"late\": [\"D\", \"E\", \"A\"], \"total\": 845}",
+    "extra": null,
+    "generated": 227
+  },
+  "R1": {
+    "correct": false,
+    "detail": "168 (expected 144)",
+    "extra": null,
+    "generated": 444
+  }
+}

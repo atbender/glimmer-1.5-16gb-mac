@@ -1,0 +1,1 @@
+Read merge.py. The function violates its docstring. Use write to save the complete fixed Python file to fixed.py. Keep the public function name and signature. No imports or top-level actions. Give a one-sentence summary when done.
