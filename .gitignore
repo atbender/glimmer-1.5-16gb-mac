@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.ruff_cache/
+*.gguf*
+*.safetensors
+*.dylib
+*.part
+mixed/
+draft/
+layout.json
+config.json
+tokenizer*.json
+generation_config.json
+chat_template.jinja
+.race.lock
+.DS_Store
+/*.jsonl

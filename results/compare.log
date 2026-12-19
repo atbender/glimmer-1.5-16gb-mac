@@ -1,0 +1,8 @@
+evaluated through layer 0
+evaluated through layer 8
+evaluated through layer 16
+evaluated through layer 24
+evaluated through layer 32
+evaluated through layer 40
+evaluated through layer 48
+{"positions": 160, "top_matches": [34, 38, 35, 37], "mean_kl_nats": [0.08941328525543213, 0.06275655329227448, 0.05621391162276268, 0.06266876310110092], "reference_nll": [2.0759055614471436, 1.1590070724487305, 2.064321279525757, 2.352010488510132], "mixed_nll": [2.1738078594207764, 1.167220950126648, 2.0576274394989014, 2.375256061553955], "ppl_ratio": 1.0311420528536457}
